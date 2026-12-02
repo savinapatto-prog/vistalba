@@ -5,22 +5,22 @@
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
-  "background_color": "#0b4a2f",
-  "theme_color": "#0b4a2f",
+  "background_color": "#24342c",
+  "theme_color": "#24342c",
   "lang": "es",
   "icons": [
     {
-      "src": "../iconos/icono-192.png",
+      "src": "iconos/icono-192.png",
       "sizes": "192x192",
       "type": "image/png"
     },
     {
-      "src": "../iconos/icono-512.png",
+      "src": "iconos/icono-512.png",
       "sizes": "512x512",
       "type": "image/png"
     },
     {
-      "src": "../iconos/icono-maskable-512.png",
+      "src": "iconos/icono-maskable-512.png",
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "maskable"
